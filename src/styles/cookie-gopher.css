@@ -136,3 +136,8 @@
 @media (prefers-reduced-motion: reduce) {
   :is(.cg-banner, .gm) *, :is(.cg-banner, .gm) *::before { animation:none !important; transition:none !important; }
 }
+
+/* Banner language (see src/components/site-lang.tsx): Spanish only on the CV page with Spanish selected */
+.site-es { display:none; }
+html[data-cv-lang="es"] body:has(.cv-page) .site-es { display:inline; }
+html[data-cv-lang="es"] body:has(.cv-page) .site-en { display:none; }

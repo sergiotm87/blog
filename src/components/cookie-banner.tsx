@@ -4,6 +4,7 @@
 // header gopher (src/components/gopher-mark.tsx): accept → the banner goes away and the cookie rolls
 // into its mouth; reject → it rolls off to the right. Styles: src/styles/cookie-gopher.css.
 import { CookieSvg } from "@/components/cookie-svg";
+import { Bi, isSpanishPage } from "@/components/site-lang";
 import {
 	type Choice,
 	OPEN_EVENT,
@@ -86,7 +87,15 @@ export function CookieBanner() {
 		// needs a reload, which waits for the "D'oh!" so the animation is not cut.
 		clearTimeout(reloadTimer.current);
 		const reload = writeConsent(choice);
-		setMessage(choice === "granted" ? "Analytics cookies accepted." : "Analytics cookies rejected.");
+		setMessage(
+			isSpanishPage()
+				? choice === "granted"
+					? "Cookies de analítica aceptadas."
+					: "Cookies de analítica rechazadas."
+				: choice === "granted"
+					? "Analytics cookies accepted."
+					: "Analytics cookies rejected.",
+		);
 		focusWasInside.current = section.current?.contains(document.activeElement) ?? false;
 		const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 		// Every choice is animated, also when reopened from "Cookie settings".
@@ -221,7 +230,7 @@ export function CookieBanner() {
 					ref={section}
 					className="cg-banner not-prose"
 					data-phase={phase}
-					aria-label="Cookie consent"
+					aria-labelledby="cg-title"
 					data-pagefind-ignore="all"
 					onFocus={(e) => {
 						const from = e.relatedTarget as HTMLElement | null;
@@ -229,20 +238,37 @@ export function CookieBanner() {
 					}}
 				>
 					<div className="cg-card">
-						<strong className="cg-title">Cookies?</strong>
+						<strong className="cg-title" id="cg-title">
+							<Bi en="Cookies?" es="¿Cookies?" />
+						</strong>
 						<p className="cg-text">
-							With your permission, this blog uses third-party cookies from Google Analytics to count visits and see
-							which posts get read. Google may also use this data for its own purposes, and it may be transferred to the
-							US. No analytics cookies are set unless you accept. You can change your mind anytime via &ldquo;Cookie
-							settings&rdquo; in the footer. <Link href="/privacy/">Cookie policy</Link>
+							<Bi
+								en={
+									<>
+										With your permission, Google Analytics sets cookies to count visits. Google may also use this data
+										for its own purposes. Change your mind anytime in &ldquo;Cookie settings&rdquo; in the footer.{" "}
+										<Link href="/privacy/">Cookie policy</Link>
+									</>
+								}
+								es={
+									<>
+										Con tu permiso, Google Analytics guarda cookies para contar las visitas. Google también puede usar
+										estos datos para sus propios fines. Puedes cambiar de opinión cuando quieras en &laquo;Configurar cookies&raquo;,
+										al pie de la página.{" "}
+										<Link href="/privacy/" hrefLang="en">
+											Política de cookies (en inglés)
+										</Link>
+									</>
+								}
+							/>
 						</p>
 						<div className="cg-actions">
 							{/* identical style; Reject first in DOM; aria-disabled (not disabled) keeps focus in place mid-animation */}
 							<button ref={firstBtn} type="button" className="cg-btn" aria-disabled={busy} onClick={() => choose("denied")}>
-								Reject
+								<Bi en="Reject" es="Rechazar" />
 							</button>
 							<button type="button" className="cg-btn" aria-disabled={busy} onClick={() => choose("granted")}>
-								Accept
+								<Bi en="Accept" es="Aceptar" />
 							</button>
 						</div>
 						<span className="cg-plate" ref={cookie} aria-hidden="true" {...{ [LOOK_ATTR]: "banner" }}>

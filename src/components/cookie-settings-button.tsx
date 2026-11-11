@@ -1,5 +1,6 @@
 "use client";
 
+import { Bi } from "@/components/site-lang";
 import { OPEN_EVENT } from "@/lib/consent";
 
 // Reopens the consent banner so readers can change or withdraw their choice.
@@ -10,7 +11,7 @@ export function CookieSettingsButton() {
 			className="hover:underline cursor-pointer"
 			onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}
 		>
-			Cookie settings
+			<Bi en="Cookie settings" es="Configurar cookies" />
 		</button>
 	);
 }
