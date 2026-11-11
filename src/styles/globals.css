@@ -145,4 +145,8 @@
 	.x\:container {
 		@apply !max-w-[700px];
 	}
+	/* The CV needs room for two columns; same layer so this override wins */
+	.x\:container:has(.cv-page) {
+		@apply !max-w-[1000px];
+	}
 }
