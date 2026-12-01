@@ -4,6 +4,7 @@ import GiscusComments from "@/components/giscus-comments";
 import { Posts } from "@/components/posts";
 import { ReadingProgress } from "@/components/reading-progress";
 import { formatDate } from "@/lib/format-date";
+import { getPosts } from "@/lib/get-posts";
 import { IconArrowBack, IconPoint } from "@tabler/icons-react";
 import { Link } from "next-view-transitions";
 // @flow
@@ -14,13 +15,19 @@ type Props = {
 	children: React.ReactNode;
 };
 
-export function PostDetail({ metadata, children }: Props) {
+export async function PostDetail({ metadata, children }: Props) {
+	const relatedPosts = await getPosts({
+		tags: metadata.tags,
+		excludeByTitle: metadata.title as string,
+		first: 5,
+	});
+
 	return (
 		<>
 			<ReadingProgress />
 			<div className="flex items-center gap-4 text-sm mb-6">
 				<Link
-					href="/"
+					href="/posts/"
 					className="hover:underline no-underline flex items-center gap-1"
 				>
 					<IconArrowBack className="w-4" />
@@ -34,12 +41,12 @@ export function PostDetail({ metadata, children }: Props) {
 
 			{children}
 
-			<h2>Related</h2>
-			<Posts
-				tags={metadata.tags}
-				excludeByTitle={metadata.title as string}
-				first={5}
-			/>
+			{relatedPosts.length > 0 && (
+				<>
+					<h2>Related</h2>
+					<Posts posts={relatedPosts} />
+				</>
+			)}
 
 			{metadata.enableComment !== false && (
 				<div className="pt-32">

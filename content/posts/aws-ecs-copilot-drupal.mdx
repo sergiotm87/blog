@@ -74,7 +74,7 @@ copilot app init drupal
 
 Copilot will create the required AWS Identity and Access Management roles to manage the infrastructure and the sub-directory copilot/ for the required manifests.
 
-![](/images/aws-copilot-app-init.gif)
+![Running copilot app init drupal](/images/aws-copilot-app-init.gif)
 
 
 ## 3. Create the first AWS environment
@@ -85,7 +85,7 @@ A environment is the common shared resources used by the services of the app con
 copilot env init --app drupal --name dev --profile kammin --default-config
 ```
 
-![](/images/aws-copilot-env-init.gif)
+![Running copilot env init for dev environment](/images/aws-copilot-env-init.gif)
 
 
 ## 3.1 Create a Drupal service
@@ -111,7 +111,7 @@ To create additional AWS resources [check this guide](https://aws.github.io/copi
 
 There is also a sample RDS CloudFormation template in the repository with fixed values for username and password. Do not reuse this example in producction workloads. You can use secrets following [the documentation](https://aws.github.io/copilot-cli/docs/developing/secrets/).
 
-![](/images/aws-copilot-svc-init-drupal.gif)
+![Running copilot svc init for the Drupal backend service](/images/aws-copilot-svc-init-drupal.gif)
 
 After customizing our resources deploy the backend service, the s3 bucket and the RDS database with this command:
 
@@ -185,13 +185,13 @@ Step 17/17 : CMD ["php-fpm","--fpm-config","/usr/local/etc/php-fpm.conf","-c","/
 Removing intermediate container f57fa9581629
  ---> 9625be037456
 Successfully built 9625be037456
-Successfully tagged 164569299119.dkr.ecr.eu-west-1.amazonaws.com/drupal/drupal:9c587264
+Successfully tagged 123456789012.dkr.ecr.eu-west-1.amazonaws.com/drupal/drupal:9c587264
 WARNING! Your password will be stored unencrypted in /home/steran/.docker/config.json.
 Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 
 Login Succeeded
-The push refers to repository [164569299119.dkr.ecr.eu-west-1.amazonaws.com/drupal/drupal]
+The push refers to repository [123456789012.dkr.ecr.eu-west-1.amazonaws.com/drupal/drupal]
 c66c9b92c834: Pushed 
 0b89619b8195: Pushed 
 da92061480e6: Pushed 
@@ -235,7 +235,7 @@ copilot svc init --name nginx --svc-type "Load Balanced Web Service" \
 
 This service will also need access to the static files in the S3 bucket. I will attach the created task role in the drupal service with access to S3 to the nginx service using a cloud formation file in the addons directory.
 
-![](/images/aws-copilot-svc-init-nginx.gif)
+![Running copilot svc init for the nginx web service](/images/aws-copilot-svc-init-nginx.gif)
 
 Deploy the webserver by running:
 
@@ -263,13 +263,13 @@ Step 7/7 : CMD ["nginx", "-g", "daemon off;"]
  ---> Using cache
  ---> 8970911cf339
 Successfully built 8970911cf339
-Successfully tagged 164569299119.dkr.ecr.eu-west-1.amazonaws.com/drupal/nginx:9c587264
+Successfully tagged 123456789012.dkr.ecr.eu-west-1.amazonaws.com/drupal/nginx:9c587264
 WARNING! Your password will be stored unencrypted in /home/steran/.docker/config.json.
 Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 
 Login Succeeded
-The push refers to repository [164569299119.dkr.ecr.eu-west-1.amazonaws.com/drupal/nginx]
+The push refers to repository [123456789012.dkr.ecr.eu-west-1.amazonaws.com/drupal/nginx]
 9d5ab819b891: Pushed 
 93e8457b8e86: Pushed 
 02c85958d14e: Pushed 
@@ -319,13 +319,13 @@ Step 4/4 : CMD ["/assets/scripts/db_migrate.sh"]
  ---> Using cache
  ---> d857db40fc4c
 Successfully built d857db40fc4c
-Successfully tagged 164569299119.dkr.ecr.eu-west-1.amazonaws.com/copilot-drupalmigrate:latest
+Successfully tagged 123456789012.dkr.ecr.eu-west-1.amazonaws.com/copilot-drupalmigrate:latest
 WARNING! Your password will be stored unencrypted in /home/steran/.docker/config.json.
 Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 
 Login Succeeded
-The push refers to repository [164569299119.dkr.ecr.eu-west-1.amazonaws.com/copilot-drupalmigrate]
+The push refers to repository [123456789012.dkr.ecr.eu-west-1.amazonaws.com/copilot-drupalmigrate]
 7a3251d8fb97: Layer already exists 
 94ae59e3f0e1: Layer already exists 
 06f2e1371265: Layer already exists 
@@ -373,7 +373,7 @@ copy: s3://tetestetestetes-drupal-s3fs/s3fs-public/styles/medium_3_2_2x/public/w
 copy: s3://tetestetestetes-drupal-s3fs/s3fs-public/translations/.htaccess to s3://drupal-dev-drupal-static-files/s3fs-public/translations/.htaccess
 download: s3://tetestetestetes-drupal-s3fs/mysql-backups/drupal_umami_202101112017.sql to ./mysql_dump.sql
 copilot-task/drupalmigrat  [info] Executing: command -v mysql [0.79 sec, 9.52 MB]
-copilot-task/drupalmigrat  [info] Executing: mysql --defaults-file=/tmp/drush_lidJBj --database=drupal --host=dr1e5h2wuan1rsf.cqrlqadfjarc.eu-west-1.rds.amazonaws.com --port=3306 --silent -A < /opt/drupal/mysql_dump.sql [0.89 sec, 9.64 MB]
+copilot-task/drupalmigrat  [info] Executing: mysql --defaults-file=/tmp/drush_lidJBj --database=drupal --host=drupal-db.example.eu-west-1.rds.amazonaws.com --port=3306 --silent -A < /opt/drupal/mysql_dump.sql [0.89 sec, 9.64 MB]
 Task has stopped.
 ```
 
@@ -381,7 +381,7 @@ Task has stopped.
 
 After the sync job the site is up.
 
-![](/images/aws_copilot_umami_screenshot.png)
+![Drupal Umami sample site running on AWS ECS](/images/aws_copilot_umami_screenshot.png)
 
 ## Delete app
 

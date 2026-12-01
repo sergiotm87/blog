@@ -1,7 +1,7 @@
 ---
 title: "FastAPI auto generated load testing with K6"
 date: 2021-06-23
-description: "FastAPI load testing whith k6.io."
+description: "FastAPI load testing with k6.io."
 author: Sergio Teran
 tags:
   [
@@ -124,7 +124,7 @@ Launch the python app and check the auto-generated docs at [http://localhost/doc
 docker-compose run -u ${UID} --rm openapi-cli
 ```
 
-The script need to be updated/tuned after being generated. Check again the [recomendations](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/#considerations-for-the-generated-script) by k6 in the linked post. This is a slightly updated version of the script.
+The script need to be updated/tuned after being generated. Check again the [recommendations](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/#considerations-for-the-generated-script) by k6 in the linked post. This is a slightly updated version of the script.
 
 Copy this file to $\{PWD}/ci/k6/script.js or check the required changes:
 
@@ -168,6 +168,7 @@ export default function() {
         });
         sleep(SLEEP_DURATION);
     });
+}
 ```
 
 #### Execute K6 script 
