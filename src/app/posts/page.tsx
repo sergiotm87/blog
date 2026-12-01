@@ -1,9 +1,18 @@
 import { Posts } from "@/components/posts";
+import { siteUrl } from "@/lib/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
 	title: "Posts",
 	description: "All blog posts and articles.",
+	alternates: {
+		canonical: siteUrl("/posts"),
+	},
+	openGraph: {
+		title: "Posts | Kammin",
+		description: "All blog posts and articles.",
+		url: siteUrl("/posts"),
+	},
 };
 
 export default function PostsPage() {

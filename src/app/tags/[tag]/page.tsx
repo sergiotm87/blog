@@ -1,6 +1,7 @@
 import { Posts } from "@/components/posts";
 import { Tags } from "@/components/tags";
 import { getTags } from "@/lib/get-tags";
+import { siteUrl } from "@/lib/site";
 import type { Metadata } from "next";
 
 type TagPageParams = {
@@ -13,8 +14,16 @@ type TagPageProps = {
 
 export async function generateMetadata(props: TagPageProps): Promise<Metadata> {
 	const params = await props.params;
+	const decodedTag = decodeURIComponent(params.tag);
+	const title = `Posts Tagged with "${decodedTag}"`;
+	const canonical = siteUrl(`/tags/${encodeURIComponent(decodedTag)}`);
 	return {
-		title: `Posts Tagged with "${decodeURIComponent(params.tag)}"`,
+		title,
+		alternates: { canonical },
+		openGraph: {
+			title: `${title} | Kammin`,
+			url: canonical,
+		},
 	};
 }
 

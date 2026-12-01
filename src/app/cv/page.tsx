@@ -4,6 +4,7 @@ import { CvPdfButton } from "@/components/cv/pdf-button";
 import cvEs from "@/data/cv/MAC.json";
 import cvEn from "@/data/cv/MAC_EN.json";
 import { CV_LANG_INLINE_SCRIPT } from "@/lib/cv-lang";
+import { siteUrl } from "@/lib/site";
 import "@/styles/cv.css";
 import type { Metadata } from "next";
 
@@ -11,6 +12,16 @@ export const metadata: Metadata = {
 	title: "CV",
 	description:
 		"Sergio Teran Monge, DevEx and Platform Engineer: curriculum vitae in Spanish and English.",
+	alternates: {
+		canonical: siteUrl("/cv"),
+	},
+	openGraph: {
+		title: "CV | Kammin",
+		description:
+			"Sergio Teran Monge, DevEx and Platform Engineer: curriculum vitae in Spanish and English.",
+		url: siteUrl("/cv"),
+		type: "profile",
+	},
 };
 
 // Both languages are in the static HTML; <html data-cv-lang> picks the visible
