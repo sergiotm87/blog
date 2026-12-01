@@ -27,7 +27,7 @@ const T = {
 		practices: "Buenas prácticas",
 		blog: "Blog",
 		techs: "Tecnologías",
-		caseStudy: "Caso publicado en",
+		caseStudy: "Publicado en",
 		valid: (a: string, b: string) => `Válida de ${a} a ${b}`,
 		levels: {
 			"Native or bilingual proficiency": "nativo",
@@ -49,10 +49,10 @@ const T = {
 		languages: "Languages",
 		contact: "Contact",
 		links: "Links",
-		practices: "Good practices",
+		practices: "Engineering practices",
 		blog: "Blog",
 		techs: "Technologies",
-		caseStudy: "Case study on",
+		caseStudy: "Featured on",
 		valid: (a: string, b: string) => `Valid from ${a} to ${b}`,
 		levels: {
 			"Native or bilingual proficiency": "native",
@@ -90,31 +90,17 @@ function LinkIcon({ type }: { type: string }) {
 	);
 }
 
-// Print-only URL (host + path), which ATS parsers recognise as a link; on
-// screen the icon says it all. <wbr> lets a long path break after "/".
-function linkUrl(url: string): ReactNode {
-	try {
-		const u = new URL(url);
-		const path = u.pathname.replace(/\/+$/, "");
-		const host = u.hostname.replace(/^www\./, "").replace(/^twitter\.com$/, "x.com");
-		return [
-			"https://",
-			...(host + path).split("/").flatMap((seg, i) => {
-				const part = (
-					<span key={seg} className="cv-nb">
-						{i === 0 ? seg : `/${seg}`}
-					</span>
-				);
-				return i === 0 ? [part] : [<wbr key={`${seg}-wbr`} />, part];
-			}),
-		];
-	} catch {
-		return url;
-	}
+function credentialLabel(url: string) {
+	const host = hostOf(url);
+	return host === "credly.com" ? "Credly" : host;
 }
 
 // The MAC spells some names inconsistently between sections.
-const techName = (n: string) => (n === "Github Actions" ? "GitHub Actions" : n);
+const TECH_NAME: Record<string, string> = {
+	"Github Actions": "GitHub Actions",
+	VMWare: "VMware",
+};
+const techName = (n: string) => TECH_NAME[n] ?? n;
 
 // Dates are "YYYY-MM-01": read them from the string, never through Date, so
 // the month can't shift with the reader's time zone.
@@ -185,11 +171,12 @@ function Prose({ text, lang }: { text: string; lang?: CvLang }) {
 		const joined = para.join(" ");
 		if (para.length && lang && ONLY_URL_RE.test(joined)) {
 			// A bare link on its own line: say what it is.
+			const inSpanish = lang === "en" && /\/es(-[a-z]{2})?\//i.test(joined);
 			blocks.push(
 				<p key={blocks.length} className="cv-ref">
 					{/* Whole phrase as the link text, so no parser glues "en" to the URL */}
 					<a href={joined} target="_blank" rel="noopener noreferrer">
-						{`${T[lang].caseStudy} ${hostOf(joined)}`}
+						{`${T[lang].caseStudy} ${hostOf(joined)}${inSpanish ? " (in Spanish)" : ""}`}
 					</a>
 				</p>,
 			);
@@ -354,16 +341,22 @@ export function CvDocument({ data, lang }: { data: any; lang: CvLang }) {
 											title={label}
 										>
 											<LinkIcon type={l.type} />
-											<span className="cv-print">{linkUrl(l.URL)}</span>
+											<span className="cv-print">{label}</span>
 										</a>
 									</li>
 								);
 							})}
 							{credentials.map((c) => (
 								<li key={c.url} className="cv-print">
-									<a href={c.url} target="_blank" rel="noopener noreferrer">
+									<a
+										href={c.url}
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label={c.name}
+										title={c.name}
+									>
 										<BadgeCheck className="cv-icon" aria-hidden="true" strokeWidth={2} />
-										<span className="cv-print">{c.url}</span>
+										<span className="cv-print">{credentialLabel(c.url)}</span>
 									</a>
 								</li>
 							))}

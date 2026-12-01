@@ -9,7 +9,7 @@
       "name": "Sergio",
       "surnames": "Teran Monge",
       "title": "DevEx | Platform Engineer",
-      "description": "Soy ingeniero de plataforma multidisciplinar con experiencia en todos los grandes proveedores cloud públicos. Disfruto con mi actual rol en Developer Experience acelerando el flujo y mejorando la calidad del SDLC. Me gustaría idealmente trabajar como MLOps para soluciones con Deep/Reinforcement Learning y World Models.\n",
+      "description": "Soy ingeniero de plataforma multidisciplinar con experiencia en los principales proveedores cloud públicos (AWS, Azure y GCP). Disfruto con mi actual rol en Developer Experience, acelerando la entrega y mejorando la calidad del SDLC. Mi objetivo es trabajar en MLOps en soluciones de Deep/Reinforcement Learning y World Models.\n",
       "location": {
         "notes": "Autocompleted using Google Maps API (id: ChIJkWK-FBFsEg0RSFb-HGIY8DQ)",
         "country": "España",
@@ -47,7 +47,7 @@
     "jobs": [
       {
         "organization": {
-          "name": "Axpe Consulting - Telefonica"
+          "name": "Axpe Consulting – Telefónica"
         },
         "roles": [
           {
@@ -55,7 +55,7 @@
             "startDate": "2024-06-01",
             "challenges": [
               {
-                "description": "Miembro del equipo DevEx en el desarrollo del IDP interno de Telefónica \"Citadel\", con un puesto multidisciplinar como desarrollador y DevOps junto a los líderes técnicos de infraestructura, desarrollo y QA. La plataforma da soporte a múltiples proyectos internos en España y en otros países del grupo.\n\n* Desarrollo y ownership de un operador de Kubernetes en Golang para despliegues blue-green con Argo Rollouts y preview deployments integrados con la suite de testing desde GitHub Actions.\n* Creación de templates en GitHub con stacks de demostración en múltiples lenguajes.\n* Workflows de CI/CD con GitHub Actions y automatizaciones con Bash.\n* Gestión del pool de runners de GitHub Actions en OpenStack."
+                "description": "Miembro del equipo DevEx en el desarrollo de Citadel, la plataforma interna de desarrollo (IDP) de Telefónica, con un puesto multidisciplinar como desarrollador y DevOps junto a los líderes técnicos de infraestructura, desarrollo y QA. La plataforma da soporte a múltiples proyectos internos en España y en otros países del grupo.\n\n* Desarrollo y ownership de un operador de Kubernetes en Go para despliegues blue-green con Argo Rollouts y preview deployments integrados con la suite de testing desde GitHub Actions.\n* Creación de templates en GitHub con stacks de referencia en múltiples lenguajes.\n* Workflows de CI/CD con GitHub Actions y automatizaciones con Bash.\n* Gestión del pool de runners de GitHub Actions en OpenStack."
               }
             ],
             "competences": [
@@ -68,7 +68,7 @@
                 "type": "technology"
               },
               {
-                "name": "Github Actions",
+                "name": "GitHub Actions",
                 "type": "technology"
               },
               {
@@ -93,7 +93,7 @@
       },
       {
         "organization": {
-          "name": "Axpe Consulting - Metro"
+          "name": "Axpe Consulting – Metro"
         },
         "roles": [
           {
@@ -102,12 +102,12 @@
             "finishDate": "2024-06-01",
             "challenges": [
               {
-                "description": "Único técnico cloud/DevOps en un pequeño equipo dedicado al producto 'Umami' de Metro para logística en los almacenes Makro.\n\n* Mantenimiento de todos los entornos en GCP.\n* Migración de servicios on-premise a GCP.\n* Integración de observabilidad en el producto.\n* Desarrollo de la CI/CD con GitHub Actions.\n* Soporte a los equipos de desarrollo."
+                "description": "Único técnico cloud/DevOps en un pequeño equipo dedicado al producto Umami de Metro para logística en los almacenes Makro.\n\n* Mantenimiento de todos los entornos en GCP.\n* Migración de servicios on-premises a GCP.\n* Integración de observabilidad en el producto.\n* Desarrollo de la CI/CD con GitHub Actions.\n* Soporte a los equipos de desarrollo."
               }
             ],
             "competences": [
               {
-                "name": "Github Actions",
+                "name": "GitHub Actions",
                 "type": "technology"
               },
               {
@@ -128,7 +128,7 @@
       },
       {
         "organization": {
-          "name": "Axpe Consulting - Telefonica"
+          "name": "Axpe Consulting – Telefónica"
         },
         "roles": [
           {
@@ -137,7 +137,7 @@
             "finishDate": "2023-12-01",
             "challenges": [
               {
-                "description": "Release Engineer en el proyecto HAC de Telefónica (análisis de telemetría y gestión de dispositivos IoT): actualización de la infraestructura en cada release a partir de los requisitos de ingeniería y producto.\n\n* Habilité el despliegue del producto por parte de equipos de Telefónica en otros países, con sus particularidades, mientras se añadían features.\n* Impulsé e implementé una mejora en la arquitectura IaC de Ansible + Terraform que eliminó un fuerte acoplamiento entre los pasos del ciclo de vida del producto: más iteración durante el desarrollo y menos tiempo y complejidad en despliegue y rollback.\n\nhttps://news.microsoft.com/es-es/2023/10/11/telefonica-optimiza-la-gestion-de-la-conectividad-domestica-de-sus-clientes-con-microsoft-azure-iot/"
+                "description": "Release Engineer en el proyecto HAC de Telefónica (análisis de telemetría y gestión de dispositivos IoT): actualización de la infraestructura en cada release a partir de los requisitos de ingeniería y producto.\n\n* Habilitación del despliegue del producto por parte de equipos de Telefónica en otros países, con sus particularidades, sin frenar el desarrollo continuo de nuevas funcionalidades.\n* Rediseño de la arquitectura IaC de Ansible y Terraform para eliminar el fuerte acoplamiento entre los pasos del ciclo de vida del producto, acelerando la iteración en desarrollo y reduciendo tiempo y complejidad en despliegues y rollbacks.\n\nhttps://news.microsoft.com/es-es/2023/10/11/telefonica-optimiza-la-gestion-de-la-conectividad-domestica-de-sus-clientes-con-microsoft-azure-iot/"
               }
             ],
             "competences": [
@@ -176,7 +176,7 @@
             "finishDate": "2023-02-01",
             "challenges": [
               {
-                "description": "Puesto de perfil muy horizontal en una empresa de desarrollo.\n\n* Diseño y creación de arquitecturas cloud en AWS y on-premise.\n* Despliegue y gestión de clusters de Kubernetes.\n* Migración de aplicaciones legacy.\n* Programación de herramientas internas.\n* Soporte a equipos de desarrollo.\n* Formación interna y documentación técnica.\n* Creación y mejora de procedimientos con metodologías ágiles y buenas prácticas como infraestructura como código."
+                "description": "Puesto de perfil muy horizontal en una empresa de desarrollo.\n\n* Diseño y creación de arquitecturas cloud en AWS y on-premises.\n* Despliegue y gestión de clústeres de Kubernetes.\n* Migración de aplicaciones legacy.\n* Programación de herramientas internas.\n* Soporte a equipos de desarrollo.\n* Formación interna y documentación técnica.\n* Creación y mejora de procedimientos con metodologías ágiles y buenas prácticas como Infrastructure as Code (IaC)."
               }
             ],
             "competences": [
@@ -209,7 +209,7 @@
                 "type": "technology"
               },
               {
-                "name": "VMWare",
+                "name": "VMware",
                 "type": "technology"
               },
               {
@@ -225,13 +225,13 @@
       {
         "details": {
           "name": "Kajuna",
-          "description": "Plataforma DSS (Decision Support System) de trading en un monorepo con varios servicios:\n* Análisis de datos.\n* Pipelines de ML.\n* Backtesting.\n* Recomendaciones.",
+          "description": "Plataforma Decision Support System (DSS) de trading con varios servicios:\n* Análisis de datos\n* Pipelines de ML\n* Backtesting\n* Recomendaciones",
           "URL": "https://kajuna.app"
         },
         "type": "sideProject",
         "roles": [
           {
-            "name": "Developer",
+            "name": "Creador y desarrollador",
             "startDate": "2025-02-01",
             "competences": [
               {
@@ -239,7 +239,7 @@
                 "type": "technology"
               },
               {
-                "name": "Github Actions",
+                "name": "GitHub Actions",
                 "type": "technology"
               },
               {
@@ -408,12 +408,7 @@
       "contactMails": [
         "sergiotm87@gmail.com"
       ],
-      "phoneNumbers": [
-        {
-          "countryCode": 34,
-          "number": "640573212"
-        }
-      ]
+      "phoneNumbers": []
     },
     "preferences": {
       "preferredCompetences": [
@@ -462,7 +457,7 @@
       }
     ],
     "desiredJobDescription": "Laboratorio de IA que trabaje con world models o empresa orientada a datos",
-    "goodPractices": "* Desarrollo de tooling interno a medida, con filosofía UNIX y bajo acoplamiento.\n* Infrastructure as Code declarativa antes que imperativa, con gestión del estado y auditoría.\n* Testing de infraestructura con las mismas prácticas que el software.\n* CI/CD con shift-left, selective testing y preview environments para equipos que iteran con autonomía.\n",
+    "goodPractices": "* Desarrollo de tooling interno a medida, con filosofía Unix y bajo acoplamiento.\n* Infrastructure as Code declarativa antes que imperativa, con gestión del estado y auditoría.\n* Testing de infraestructura con las mismas prácticas que el software.\n* CI/CD con shift-left testing, selective testing y preview environments para equipos que iteran con autonomía.\n",
     "projects": [
       {
         "name": "Kajuna"

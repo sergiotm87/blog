@@ -2,8 +2,9 @@
    name, full width on top. The presentation reads as two columns (contact on
    the side, summary beside it); experience and the rest run the full width. */
 
-/* The CV carries its own header: no blog logo on this page */
-body:has(.cv-page) .custom-header {
+/* The CV carries its own header: no blog logo (nor its credit) on this page */
+body:has(.cv-page) .custom-header,
+body:has(.cv-page) .gopher-credit {
 	display: none;
 }
 
@@ -465,12 +466,9 @@ html:not([data-cv-lang="es"]) .cv-switch button[data-lang="en"] {
 		content: " · ";
 		color: #888;
 	}
-	/* Links: one "icon url" per line */
+	/* Links: inline "icon label" items separated by middle dots */
 	.cv-page .cv-links {
 		display: block;
-	}
-	.cv-page .cv-side-block .cv-links li {
-		display: block !important;
 	}
 	.cv-page .cv .cv-links a {
 		display: inline;
@@ -478,6 +476,7 @@ html:not([data-cv-lang="es"]) .cv-switch button[data-lang="en"] {
 		height: auto;
 		border: 0;
 		border-radius: 0;
+		white-space: nowrap;
 	}
 	.cv-page .cv-icon {
 		display: inline-block;
@@ -490,24 +489,8 @@ html:not([data-cv-lang="es"]) .cv-switch button[data-lang="en"] {
 	.cv-page .cv-side-block .cv-links li.cv-no-print {
 		display: none !important;
 	}
-	.cv-page .cv-side-block .cv-links li::before {
-		content: none;
-	}
 	.cv-page .cv-head h1 {
 		word-spacing: 0.15em;
-	}
-	/* Links: "GitHub: handle", never split inside the handle or URL */
-	.cv-page .cv-links li {
-		display: block;
-	}
-	.cv-page .cv-links a {
-		white-space: nowrap;
-	}
-	.cv-page .cv-links .cv-print {
-		white-space: normal;
-	}
-	.cv-page .cv-links .cv-nb {
-		white-space: nowrap;
 	}
 	.cv-page .cv-side-block li > .cv-k {
 		display: inline;

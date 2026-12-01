@@ -9,7 +9,7 @@
       "name": "Sergio",
       "surnames": "Teran Monge",
       "title": "DevEx | Platform Engineer",
-      "description": "I am a multidisciplinary platform engineer with experience across all the major public cloud providers. I enjoy my current role in Developer Experience, speeding up the flow and improving the quality of the SDLC. Ideally, I would like to work in MLOps on Deep/Reinforcement Learning and World Models solutions.\n",
+      "description": "Multidisciplinary Platform Engineer with experience across all major public cloud providers (AWS, Azure, and GCP). Currently focused on Developer Experience, accelerating delivery and improving SDLC quality, with the goal of working in MLOps on deep learning, reinforcement learning, and world models.\n",
       "location": {
         "notes": "Autocompleted using Google Maps API (id: ChIJkWK-FBFsEg0RSFb-HGIY8DQ)",
         "country": "Spain",
@@ -47,7 +47,7 @@
     "jobs": [
       {
         "organization": {
-          "name": "Axpe Consulting - Telefonica"
+          "name": "Axpe Consulting – Telefónica"
         },
         "roles": [
           {
@@ -55,7 +55,7 @@
             "startDate": "2024-06-01",
             "challenges": [
               {
-                "description": "Member of the DevEx team developing Telefónica's internal IDP \"Citadel\", in a multidisciplinary developer and DevOps role alongside the technical leads for infrastructure, development and QA. The platform supports multiple internal projects in Spain and other countries within the group.\n\n* Built and owned a Kubernetes operator in Golang for blue-green deployments with Argo Rollouts and preview deployments integrated with the testing suite from GitHub Actions.\n* Built GitHub templates with demonstration stacks in multiple languages.\n* CI/CD workflows with GitHub Actions and Bash automations.\n* Managed the GitHub Actions runner pool on OpenStack."
+                "description": "Member of the DevEx team building Telefónica's Internal Developer Platform (IDP), Citadel, in a multidisciplinary developer and DevOps role alongside the technical leads for infrastructure, development, and QA. The platform supports multiple internal projects in Spain and other countries within the group.\n\n* Build and own a Kubernetes operator in Go for blue-green deployments with Argo Rollouts and preview deployments integrated with the test suite via GitHub Actions.\n* Create GitHub starter templates with reference stacks in multiple languages.\n* Build and maintain CI/CD workflows with GitHub Actions and Bash automation scripts.\n* Manage the GitHub Actions runner pool on OpenStack."
               }
             ],
             "competences": [
@@ -68,7 +68,7 @@
                 "type": "technology"
               },
               {
-                "name": "Github Actions",
+                "name": "GitHub Actions",
                 "type": "technology"
               },
               {
@@ -93,7 +93,7 @@
       },
       {
         "organization": {
-          "name": "Axpe Consulting - Metro"
+          "name": "Axpe Consulting – Metro"
         },
         "roles": [
           {
@@ -102,12 +102,12 @@
             "finishDate": "2024-06-01",
             "challenges": [
               {
-                "description": "Sole cloud/DevOps engineer in a small team dedicated to Metro's 'Umami' product for logistics in Makro warehouses.\n\n* Maintained all environments in GCP.\n* Migrated on-premise services to GCP.\n* Integrated observability into the product.\n* Developed the CI/CD pipelines with GitHub Actions.\n* Supported the development teams."
+                "description": "Sole cloud/DevOps engineer on a small team dedicated to Metro's Umami logistics product for Makro warehouses.\n\n* Maintained all environments on GCP.\n* Migrated on-premises services to GCP.\n* Integrated observability into the product.\n* Built CI/CD pipelines with GitHub Actions.\n* Supported development teams."
               }
             ],
             "competences": [
               {
-                "name": "Github Actions",
+                "name": "GitHub Actions",
                 "type": "technology"
               },
               {
@@ -128,7 +128,7 @@
       },
       {
         "organization": {
-          "name": "Axpe Consulting - Telefonica"
+          "name": "Axpe Consulting – Telefónica"
         },
         "roles": [
           {
@@ -137,7 +137,7 @@
             "finishDate": "2023-12-01",
             "challenges": [
               {
-                "description": "Release Engineer on Telefónica's HAC project (telemetry analysis and IoT device management): infrastructure updates for each release based on engineering and product requirements.\n\n* Enabled Telefónica teams in other countries to deploy the product with their own local requirements while features kept being added.\n* Drove and implemented an improvement to the Ansible + Terraform IaC architecture that removed tight coupling between product lifecycle steps: faster development iteration and less time and complexity in deployment and rollback.\n\nhttps://news.microsoft.com/es-es/2023/10/11/telefonica-optimiza-la-gestion-de-la-conectividad-domestica-de-sus-clientes-con-microsoft-azure-iot/"
+                "description": "Release Engineer on Telefónica's HAC project (telemetry analysis and IoT device management), responsible for infrastructure updates for each release based on engineering and product requirements.\n\n* Enabled Telefónica teams in other countries to deploy the product with their own local requirements without slowing down ongoing feature delivery.\n* Redesigned the Ansible and Terraform IaC architecture to decouple product lifecycle stages, enabling faster development iterations while reducing deployment and rollback time and complexity.\n\nhttps://news.microsoft.com/es-es/2023/10/11/telefonica-optimiza-la-gestion-de-la-conectividad-domestica-de-sus-clientes-con-microsoft-azure-iot/"
               }
             ],
             "competences": [
@@ -176,7 +176,7 @@
             "finishDate": "2023-02-01",
             "challenges": [
               {
-                "description": "Very horizontal role at a software development company.\n\n* Designed and built cloud architectures on AWS and on-premise.\n* Deployed and managed Kubernetes clusters.\n* Migrated legacy applications.\n* Developed internal tools.\n* Supported development teams.\n* Internal training and technical documentation.\n* Created and improved processes with agile methodologies and good practices such as infrastructure as code."
+                "description": "Broad, cross-functional DevOps role at a software development company.\n\n* Designed and built cloud architectures across AWS and on-premises environments.\n* Deployed and managed Kubernetes clusters.\n* Migrated legacy applications.\n* Developed internal tools.\n* Supported development teams.\n* Delivered internal training and authored technical documentation.\n* Created and improved processes with agile methodologies and best practices such as Infrastructure as Code (IaC)."
               }
             ],
             "competences": [
@@ -209,7 +209,7 @@
                 "type": "technology"
               },
               {
-                "name": "VMWare",
+                "name": "VMware",
                 "type": "technology"
               },
               {
@@ -225,13 +225,13 @@
       {
         "details": {
           "name": "Kajuna",
-          "description": "Trading DSS (Decision Support System) platform in a monorepo with several services:\n* Data analysis.\n* ML pipelines.\n* Backtesting.\n* Recommendations.",
+          "description": "Trading Decision Support System (DSS) platform with several services:\n* Data analysis\n* ML pipelines\n* Backtesting\n* Recommendations",
           "URL": "https://kajuna.app"
         },
         "type": "sideProject",
         "roles": [
           {
-            "name": "Developer",
+            "name": "Creator & Developer",
             "startDate": "2025-02-01",
             "competences": [
               {
@@ -239,7 +239,7 @@
                 "type": "technology"
               },
               {
-                "name": "Github Actions",
+                "name": "GitHub Actions",
                 "type": "technology"
               },
               {
@@ -359,11 +359,11 @@
       {
         "studyType": "officialDegree",
         "degreeAchieved": true,
-        "name": "Higher Vocational Training in Network Systems Administration (ASIR)",
+        "name": "Higher Vocational Degree in Network Systems Administration (ASIR, EQF Level 5)",
         "startDate": "2016-09-01",
         "institution": {
           "name": "IES Gonzalo Nazareno",
-          "description": "Network Systems Administration course at IES Gonzalo Nazareno.\nMain modules: Linux systems, databases, networking, and programming.\n* Application deployment with Docker and Kubernetes.\n* Project management and teamwork with a strong focus on autonomy and self-learning."
+          "description": "Network Systems Administration course at IES Gonzalo Nazareno.\nMain modules: Linux systems, databases, networking, and programming.\n* Application deployment with Docker and Kubernetes.\n* Project management and teamwork with a strong focus on autonomy and self-directed learning."
         },
         "finishDate": "2018-06-01"
       }
@@ -408,12 +408,7 @@
       "contactMails": [
         "sergiotm87@gmail.com"
       ],
-      "phoneNumbers": [
-        {
-          "countryCode": 34,
-          "number": "640573212"
-        }
-      ]
+      "phoneNumbers": []
     },
     "preferences": {
       "preferredCompetences": [
@@ -462,7 +457,7 @@
       }
     ],
     "desiredJobDescription": "An AI lab working on world models, or a data-driven company",
-    "goodPractices": "* Custom internal tooling, with a UNIX philosophy and loose coupling.\n* Declarative over imperative Infrastructure as Code, with state management and auditing.\n* Infrastructure testing with the same practices as software.\n* CI/CD with shift-left, selective testing and preview environments for teams that iterate autonomously.\n",
+    "goodPractices": "* Custom internal tooling guided by the Unix philosophy and loose coupling.\n* Declarative over imperative Infrastructure as Code, with state management and auditing.\n* Testing infrastructure with the same engineering rigor as application code.\n* CI/CD with shift-left testing, selective test execution, and preview environments for teams that iterate autonomously.\n",
     "projects": [
       {
         "name": "Kajuna"
