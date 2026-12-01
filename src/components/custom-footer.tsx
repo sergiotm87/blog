@@ -1,8 +1,9 @@
 import { CookieSettingsButton } from "@/components/cookie-settings-button";
 import { DraftSwitch } from "@/components/draft-switch";
 import { Navbar } from "@/components/navbar";
+import { Bi } from "@/components/site-lang";
 import { Link } from "next-view-transitions";
-import { Footer, ThemeSwitch } from "nextra-theme-blog";
+import { ThemeSwitch } from "nextra-theme-blog";
 import { Search } from "nextra/components";
 import { getPageMap } from "nextra/page-map";
 import React from "react";
@@ -28,9 +29,9 @@ const CustomFooter = async () => {
 				>
 					<CookieSettingsButton />
 					<Link href="/privacy/" className="no-underline hover:underline">
-						Privacy &amp; cookies
+						<Bi en="Privacy & cookies" es="Privacidad y cookies (en inglés)" />
 					</Link>
-					<span>
+					<span className="gopher-credit">
 						Gopher by{" "}
 						<a
 							href="https://go.dev/blog/gopher"

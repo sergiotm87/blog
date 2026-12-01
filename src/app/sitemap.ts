@@ -1,3 +1,4 @@
+import { siteUrl } from "@/lib/site";
 import type { MetadataRoute } from "next";
 import type { Folder, MdxFile, Meta, MetaJsonFile, PageMapItem } from "nextra";
 import { getPageMap } from "nextra/page-map";
@@ -106,14 +107,13 @@ const parsePageMapItems = (items: PageMapItem[]): SitemapEntry[] => {
 };
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-	const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sergiotm87.github.io/blog";
 	const pageMap = await getPageMap();
 
 	const entries = parsePageMapItems(pageMap);
 
 	return entries.map((entry) => ({
 		// trailingSlash export: canonical URLs end with "/"
-		url: `${baseUrl}${entry.url.endsWith("/") ? entry.url : `${entry.url}/`}`,
+		url: siteUrl(entry.url),
 		lastModified: entry.lastModified,
 		changeFrequency: "weekly" as const,
 		priority: entry.url === "/" ? 1 : 0.8,

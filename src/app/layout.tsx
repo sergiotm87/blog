@@ -4,17 +4,36 @@ import "@/styles/globals.css";
 import { CookieBanner } from "@/components/cookie-banner";
 import CustomFooter from "@/components/custom-footer";
 import CustomHeader from "@/components/custom-header";
+import { SITE_NAME, SITE_URL, siteUrl } from "@/lib/site";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Layout } from "nextra-theme-blog";
 
 export const metadata: Metadata = {
+	metadataBase: new URL(`${SITE_URL}/`),
 	title: {
-		default: "Kammin",
-		template: "%s | Kammin",
+		default: SITE_NAME,
+		template: `%s | ${SITE_NAME}`,
 	},
 	description:
 		"Sergio Teran's blog: SRE, cloud, devops and platform engineering notes, and the Kajuna side project.",
+	openGraph: {
+		type: "website",
+		siteName: SITE_NAME,
+		locale: "en_US",
+		url: siteUrl("/"),
+		images: [
+			{
+				url: `${SITE_URL}/logos/gopher-head.png`,
+				width: 201,
+				height: 127,
+				alt: SITE_NAME,
+			},
+		],
+	},
+	twitter: {
+		card: "summary",
+	},
 };
 
 const bodyFont = Inter({

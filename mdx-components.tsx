@@ -15,14 +15,8 @@ const blogComponents = getBlogMDXComponents({
 });
 
 const defaultComponents = getNextraComponents({
-	wrapper({ children, toc }) {
-		return (
-			<>
-				{children}
-
-				{/*<TOC toc={toc}/>*/}
-			</>
-		);
+	wrapper({ children }) {
+		return <>{children}</>;
 	},
 });
 

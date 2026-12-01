@@ -1,0 +1,467 @@
+{
+  "$schema": "https://raw.githubusercontent.com/getmanfred/mac/v0.5/schema/schema.json",
+  "settings": {
+    "language": "EN",
+    "MACVersion": "0.5"
+  },
+  "aboutMe": {
+    "profile": {
+      "name": "Sergio",
+      "surnames": "Teran Monge",
+      "title": "DevEx | Platform Engineer",
+      "description": "Multidisciplinary Platform Engineer with experience across all major public cloud providers (AWS, Azure, and GCP). Currently focused on Developer Experience, accelerating delivery and improving SDLC quality, with the goal of working in MLOps on deep learning, reinforcement learning, and world models.\n",
+      "location": {
+        "notes": "Autocompleted using Google Maps API (id: ChIJkWK-FBFsEg0RSFb-HGIY8DQ)",
+        "country": "Spain",
+        "region": "Andalusia",
+        "municipality": "Seville"
+      }
+    },
+    "interestingFacts": [
+      {
+        "topic": "hobbies",
+        "fact": "In my free time I enjoy movies/series, some sports, or \"yet another side project\".\n\nMy ideal plan is a barbecue with family and friends or a music festival."
+      }
+    ],
+    "relevantLinks": [
+      {
+        "type": "linkedin",
+        "URL": "https://www.linkedin.com/in/sergio-teran-monge-250941130"
+      },
+      {
+        "type": "github",
+        "URL": "https://github.com/sergiotm87"
+      },
+      {
+        "type": "twitter",
+        "URL": "https://twitter.com/sergiotm_87"
+      },
+      {
+        "type": "other",
+        "URL": "https://sergiotm87.github.io/blog/",
+        "description": "Personal blog"
+      }
+    ]
+  },
+  "experience": {
+    "jobs": [
+      {
+        "organization": {
+          "name": "Axpe Consulting – Telefónica"
+        },
+        "roles": [
+          {
+            "name": "DevEx/Platform Engineer",
+            "startDate": "2024-06-01",
+            "challenges": [
+              {
+                "description": "Member of the DevEx team building Telefónica's Internal Developer Platform (IDP), Citadel, in a multidisciplinary developer and DevOps role alongside the technical leads for infrastructure, development, and QA. The platform supports multiple internal projects in Spain and other countries within the group.\n\n* Build and own a Kubernetes operator in Go for blue-green deployments with Argo Rollouts and preview deployments integrated with the test suite via GitHub Actions.\n* Create GitHub starter templates with reference stacks in multiple languages.\n* Build and maintain CI/CD workflows with GitHub Actions and Bash automation scripts.\n* Manage the GitHub Actions runner pool on OpenStack."
+              }
+            ],
+            "competences": [
+              {
+                "name": "Azure",
+                "type": "technology"
+              },
+              {
+                "name": "Bash",
+                "type": "technology"
+              },
+              {
+                "name": "GitHub Actions",
+                "type": "technology"
+              },
+              {
+                "name": "Golang",
+                "type": "technology"
+              },
+              {
+                "name": "Kubernetes",
+                "type": "technology"
+              },
+              {
+                "name": "Argo Rollouts",
+                "type": "technology"
+              },
+              {
+                "name": "OpenStack",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "Axpe Consulting – Metro"
+        },
+        "roles": [
+          {
+            "name": "Cloud Engineer",
+            "startDate": "2024-01-01",
+            "finishDate": "2024-06-01",
+            "challenges": [
+              {
+                "description": "Sole cloud/DevOps engineer on a small team dedicated to Metro's Umami logistics product for Makro warehouses.\n\n* Maintained all environments on GCP.\n* Migrated on-premises services to GCP.\n* Integrated observability into the product.\n* Built CI/CD pipelines with GitHub Actions.\n* Supported development teams."
+              }
+            ],
+            "competences": [
+              {
+                "name": "GitHub Actions",
+                "type": "technology"
+              },
+              {
+                "name": "Google Cloud",
+                "type": "technology"
+              },
+              {
+                "name": "Kubernetes",
+                "type": "technology"
+              },
+              {
+                "name": "PostgreSQL",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "Axpe Consulting – Telefónica"
+        },
+        "roles": [
+          {
+            "name": "Cloud/Release Engineer",
+            "startDate": "2023-02-01",
+            "finishDate": "2023-12-01",
+            "challenges": [
+              {
+                "description": "Release Engineer on Telefónica's HAC project (telemetry analysis and IoT device management), responsible for infrastructure updates for each release based on engineering and product requirements.\n\n* Enabled Telefónica teams in other countries to deploy the product with their own local requirements without slowing down ongoing feature delivery.\n* Redesigned the Ansible and Terraform IaC architecture to decouple product lifecycle stages, enabling faster development iterations while reducing deployment and rollback time and complexity.\n\nhttps://news.microsoft.com/es-es/2023/10/11/telefonica-optimiza-la-gestion-de-la-conectividad-domestica-de-sus-clientes-con-microsoft-azure-iot/"
+              }
+            ],
+            "competences": [
+              {
+                "name": "Ansible",
+                "type": "technology"
+              },
+              {
+                "name": "Azure",
+                "type": "technology"
+              },
+              {
+                "name": "Databricks",
+                "type": "technology"
+              },
+              {
+                "name": "Kubernetes",
+                "type": "technology"
+              },
+              {
+                "name": "Terraform",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "Proxya"
+        },
+        "roles": [
+          {
+            "name": "DevOps Engineer",
+            "startDate": "2018-05-01",
+            "finishDate": "2023-02-01",
+            "challenges": [
+              {
+                "description": "Broad, cross-functional DevOps role at a software development company.\n\n* Designed and built cloud architectures across AWS and on-premises environments.\n* Deployed and managed Kubernetes clusters.\n* Migrated legacy applications.\n* Developed internal tools.\n* Supported development teams.\n* Delivered internal training and authored technical documentation.\n* Created and improved processes with agile methodologies and best practices such as Infrastructure as Code (IaC)."
+              }
+            ],
+            "competences": [
+              {
+                "name": "Ansible",
+                "type": "technology"
+              },
+              {
+                "name": "Bash",
+                "type": "technology"
+              },
+              {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
+                "name": "Git",
+                "type": "technology"
+              },
+              {
+                "name": "Kubernetes",
+                "type": "technology"
+              },
+              {
+                "name": "Python",
+                "type": "technology"
+              },
+              {
+                "name": "Terraform",
+                "type": "technology"
+              },
+              {
+                "name": "VMware",
+                "type": "technology"
+              },
+              {
+                "name": "AWS",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "details": {
+          "name": "Kajuna",
+          "description": "Trading Decision Support System (DSS) platform with several services:\n* Data analysis\n* ML pipelines\n* Backtesting\n* Recommendations",
+          "URL": "https://kajuna.app"
+        },
+        "type": "sideProject",
+        "roles": [
+          {
+            "name": "Creator & Developer",
+            "startDate": "2025-02-01",
+            "competences": [
+              {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
+                "name": "GitHub Actions",
+                "type": "technology"
+              },
+              {
+                "name": "Golang",
+                "type": "technology"
+              },
+              {
+                "name": "Google Cloud",
+                "type": "technology"
+              },
+              {
+                "name": "Python",
+                "type": "technology"
+              },
+              {
+                "name": "Terraform",
+                "type": "technology"
+              },
+              {
+                "name": "MLOps",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "knowledge": {
+    "languages": [
+      {
+        "name": "EN",
+        "fullName": "English",
+        "level": "Professional working proficiency"
+      },
+      {
+        "name": "ES",
+        "fullName": "Spanish",
+        "level": "Native or bilingual proficiency"
+      }
+    ],
+    "hardSkills": [
+      {
+        "skill": {
+          "name": "Ansible",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Bash",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "GitHub Actions",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Golang",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Kubernetes",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Linux",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "OpenShift",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Python",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Terraform",
+          "type": "technology"
+        }
+      }
+    ],
+    "studies": [
+      {
+        "studyType": "certification",
+        "degreeAchieved": true,
+        "name": "AWS Certified Solutions Architect – Associate",
+        "startDate": "2020-12-01",
+        "institution": {
+          "name": "Amazon Web Services",
+          "description": "Earners of this certification have a comprehensive understanding of AWS services and technologies. They demonstrated the ability to build secure and robust solutions using architectural design principles based on customer requirements. Badge owners are able to strategically design well-architected distributed systems that are scalable, resilient, efficient, and fault-tolerant.",
+          "URL": "https://www.credly.com/badges/75586bb3-0f29-485c-a5bc-d217edbe96e9?source=linked_in_profile"
+        },
+        "finishDate": "2023-12-01",
+        "linkedCompetences": [
+          {
+            "name": "AWS",
+            "type": "technology"
+          }
+        ]
+      },
+      {
+        "studyType": "officialDegree",
+        "degreeAchieved": true,
+        "name": "Higher Vocational Degree in Network Systems Administration (ASIR, EQF Level 5)",
+        "startDate": "2016-09-01",
+        "institution": {
+          "name": "IES Gonzalo Nazareno",
+          "description": "Network Systems Administration course at IES Gonzalo Nazareno.\nMain modules: Linux systems, databases, networking, and programming.\n* Application deployment with Docker and Kubernetes.\n* Project management and teamwork with a strong focus on autonomy and self-directed learning."
+        },
+        "finishDate": "2018-06-01"
+      }
+    ],
+    "softSkills": [
+      {
+        "skill": {
+          "name": "Continuous Learning",
+          "type": "practice"
+        }
+      },
+      {
+        "skill": {
+          "name": "Mentoring",
+          "type": "practice"
+        }
+      },
+      {
+        "skill": {
+          "name": "Analytical Thinking",
+          "type": "practice"
+        }
+      }
+    ]
+  },
+  "careerPreferences": {
+    "contact": {
+      "publicProfiles": [
+        {
+          "URL": "https://www.linkedin.com/in/sergio-teran-monge-250941130",
+          "type": "linkedin"
+        },
+        {
+          "URL": "https://github.com/sergiotm87",
+          "type": "github"
+        },
+        {
+          "URL": "https://twitter.com/sergiotm_87",
+          "type": "twitter"
+        }
+      ],
+      "contactMails": [
+        "sergiotm87@gmail.com"
+      ],
+      "phoneNumbers": []
+    },
+    "preferences": {
+      "preferredCompetences": [
+        {
+          "name": "Golang",
+          "type": "technology"
+        },
+        {
+          "name": "Kubernetes",
+          "type": "technology"
+        }
+      ],
+      "preferredRoles": [
+        "MLOps"
+      ]
+    },
+    "status": "searchingActively",
+    "requirements": {
+      "contractTypes": [
+        "permanent",
+        "freelance"
+      ]
+    }
+  },
+  "manfredSpecificData": {
+    "mainStackTechs": [
+      {
+        "name": "Golang",
+        "type": "technology"
+      },
+      {
+        "name": "Kubernetes",
+        "type": "technology"
+      },
+      {
+        "name": "Linux",
+        "type": "technology"
+      },
+      {
+        "name": "Python",
+        "type": "technology"
+      },
+      {
+        "name": "Terraform",
+        "type": "technology"
+      }
+    ],
+    "desiredJobDescription": "An AI lab working on world models, or a data-driven company",
+    "goodPractices": "* Custom internal tooling guided by the Unix philosophy and loose coupling.\n* Declarative over imperative Infrastructure as Code, with state management and auditing.\n* Testing infrastructure with the same engineering rigor as application code.\n* CI/CD with shift-left testing, selective test execution, and preview environments for teams that iterate autonomously.\n",
+    "projects": [
+      {
+        "name": "Kajuna"
+      }
+    ]
+  }
+}

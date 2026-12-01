@@ -1,4 +1,5 @@
 import { PostDetail } from "@/components/post-detail";
+import { siteUrl } from "@/lib/site";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { generateStaticParamsFor, importPage } from "nextra/pages";
@@ -46,7 +47,22 @@ export const dynamicParams = false;
 export async function generateMetadata(props: PageProps): Promise<Metadata> {
 	const params = await props.params;
 	const { metadata } = await importPage(params.mdxPath);
-	return metadata;
+	const route = params.mdxPath?.length ? `/${params.mdxPath.join("/")}` : "/";
+	const isPost = params.mdxPath?.length > 1 && params.mdxPath[0] === "posts";
+	const canonical = siteUrl(route);
+	const date = (metadata as CustomMetadata).date;
+
+	return {
+		...metadata,
+		alternates: { canonical },
+		openGraph: {
+			title: typeof metadata.title === "string" ? metadata.title : undefined,
+			description: metadata.description ?? undefined,
+			url: canonical,
+			type: isPost ? "article" : "website",
+			...(isPost && date ? { publishedTime: new Date(date).toISOString() } : {}),
+		},
+	};
 }
 
 const Wrapper = getMDXComponents().wrapper;
